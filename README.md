@@ -1,5 +1,12 @@
 # ArchiSteamFarm Docker Setup
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-718096?style=flat-square)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Linux-4a5568?style=flat-square)](#)
+[![Status](https://img.shields.io/badge/status-stable-b7791f?style=flat-square)](#)
+[![Written in](https://img.shields.io/badge/written%20in-Shell-b7791f?style=flat-square)](#)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+[![Discord user](https://img.shields.io/badge/Discord-%40mogelpeter-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+
 A comprehensive setup script for [ArchiSteamFarm](https://github.com/JustArchiNET/ArchiSteamFarm) with Docker, including automatic web interface configuration and easy Steam authentication handling.
 
 ## Features
